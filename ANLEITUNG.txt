@@ -1,0 +1,9 @@
+YSM DESIGN STUDIO
+
+Kostenlos veröffentlichen: ZIP entpacken, einen öffentlichen GitHub-Repository erstellen, index.html, manifest.webmanifest, sw.js und beide PNG-Icons ins Hauptverzeichnis hochladen. Settings > Pages > Deploy from a branch > main / root > Save. Die angezeigte HTTPS-Adresse öffnen. Keine privaten Designs in das Repository hochladen.
+
+Mac: Safari > Ablage > Zum Dock hinzufügen (macOS Sonoma oder neuer), alternativ Chrome Installationsmenü. iPad/iPhone: Safari > Teilen > Zum Home-Bildschirm. Einmal online öffnen, damit Offline-Dateien gespeichert werden.
+
+iCloud: Projekt sichern, JSON-Datei in iCloud Drive ablegen (Finder oder Dateien-App). Auf anderem Gerät Projekt öffnen und JSON auswählen. Nach Änderungen erneut speichern und alte Version bewusst ersetzen. Kein automatischer Abgleich; nicht gleichzeitig bearbeiten.
+
+Die App nutzt die vorhandene Version 4, keine echten 3D-Modelle. Apple-Geräte wurden nicht getestet.
